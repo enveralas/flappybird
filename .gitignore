@@ -1,0 +1,31 @@
+# Build output
+/bin/
+/obj/
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
